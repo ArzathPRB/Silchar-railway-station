@@ -1,0 +1,8 @@
+{
+  "name": "Remix SCL — Intelligent Railway Station",
+  "description": "Independent conceptual 3D parametric architectural and BIM viewer showcasing the redevelopment of Silchar Railway Station, Assam, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
